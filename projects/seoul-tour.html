@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Seoul Tour · 유지원</title>
+<meta name="description" content="서울 관광지 263곳을 다섯 개 API로 평가해 관광 지수를 만들고, 슬라이더로 "모두가 가는 곳"과 "현지인이 아는 곳" 사이를 오가게 했어요.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans+KR:wght@400;500;700&family=Space+Grotesk:wght@500;700&display=swap">
+<link rel="stylesheet" href="../style.css">
+</head>
+<body class="sub">
+<div class="wrap">
+  <aside class="id">
+    <div class="kicker">Portfolio · 2026</div>
+    <h1>유지원<span>Jiwon Yoo</span></h1>
+    <p>연세대학교 컴퓨터과학과 · 인공지능학 복수전공. 짧은 시간에 몰입해서, AI로 사람들이 실제로 겪는 불편을 푸는 서비스를 만듭니다.</p>
+    <dl class="meta">
+      <div><dt>EMAIL</dt><dd><a href="mailto:y55j2w5n@gmail.com">y55j2w5n@gmail.com</a></dd></div><div><dt>EMAIL</dt><dd><a href="mailto:uzo5525@yonsei.ac.kr">uzo5525@yonsei.ac.kr</a></dd></div>
+      <div><dt>GITHUB</dt><dd><a href="https://github.com/uzo5525" target="_blank" rel="noopener">github.com/uzo5525</a></dd></div>
+      <div><dt>BASE</dt><dd>서울</dd></div>
+    </dl>
+    <nav class="topnav" aria-label="사이트"><a href="../index.html">홈</a><a href="../index.html#projects">프로젝트</a><a href="../academics.html">학업</a><a href="../index.html#awards">수상</a><a href="../index.html#activities">활동</a></nav>
+  </aside>
+  <main>
+
+    <a class="back" href="../index.html#projects">← 프로젝트 목록</a>
+    <section class="detail">
+      <div class="p-top"><span class="tag">팀장 · 백엔드</span><span>2026 봄 · 인터넷프로그래밍 팀 프로젝트 · 5명</span></div>
+      <h2 class="title">Seoul Tour</h2>
+      <p class="subtitle">대중 ↔ 로컬 슬라이더로 순위가 바뀌는 서울 관광지 지도</p>
+    </section>
+    <section><div class="facts"><div class="fact"><b>263곳</b><span>서울 전역 수집</span></div><div class="fact"><b>5개</b><span>공공·민간 API 결합</span></div><div class="fact"><b>팀장</b><span>백엔드·총괄</span></div></div></section>
+    
+    <section class="detail"><div class="block"><h3>하는 일</h3><ul><li>매력도 = 별점(베이지안 보정) 60% + 무장애 20% + 날씨 20%, 인기도 = 리뷰 수와 블로그 언급 수를 로그 정규화해서 반씩.</li><li>슬라이더(α)를 움직이면 서버 호출 없이 브라우저에서 바로 다시 계산해 지도 핀 색과 순위를 바꿔요.</li><li>비가 오면 실내 장소 +15, 야외 −10, 맑으면 야외 +15로 실시간 보정해요.</li></ul></div><div class="block"><h3>내 역할</h3><ul><li>팀장으로 일정과 역할을 나누고, 백엔드를 맡았어요: 카카오 로컬 API로 서울을 9개 격자로 나눠 수집, Google Places·네이버·관광공사·기상청 연동, 캐시, Railway 배포.</li></ul></div></section>
+    <section><div class="stack"><span>Node.js</span><span>Express</span><span>JavaScript</span><span>d3.js</span><span>Kakao Maps</span><span>Railway</span></div><div class="links"><a href="https://uzo5525.github.io/SeoulTour/frontend/front.html" target="_blank" rel="noopener">서비스 써 보기 ↗</a><a href="https://github.com/uzo5525/SeoulTour" target="_blank" rel="noopener">GitHub ↗</a></div></section>
+    <footer>© 2026 유지원 · Jiwon Yoo</footer>
+  </main>
+</div>
+</body>
+</html>

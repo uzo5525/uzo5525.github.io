@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>깃발 대항전 AI · 유지원</title>
+<meta name="description" content="v1부터 v45까지 45번 고치고, 수십만 경기를 자동으로 돌리고, 실전 리플레이 48경기를 역추적해 패배 원인을 숫자로 찾았어요.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans+KR:wght@400;500;700&family=Space+Grotesk:wght@500;700&display=swap">
+<link rel="stylesheet" href="../style.css">
+</head>
+<body class="sub">
+<div class="wrap">
+  <aside class="id">
+    <div class="kicker">Portfolio · 2026</div>
+    <h1>유지원<span>Jiwon Yoo</span></h1>
+    <p>연세대학교 컴퓨터과학과 · 인공지능학 복수전공. 짧은 시간에 몰입해서, AI로 사람들이 실제로 겪는 불편을 푸는 서비스를 만듭니다.</p>
+    <dl class="meta">
+      <div><dt>EMAIL</dt><dd><a href="mailto:y55j2w5n@gmail.com">y55j2w5n@gmail.com</a></dd></div><div><dt>EMAIL</dt><dd><a href="mailto:uzo5525@yonsei.ac.kr">uzo5525@yonsei.ac.kr</a></dd></div>
+      <div><dt>GITHUB</dt><dd><a href="https://github.com/uzo5525" target="_blank" rel="noopener">github.com/uzo5525</a></dd></div>
+      <div><dt>BASE</dt><dd>서울</dd></div>
+    </dl>
+    <nav class="topnav" aria-label="사이트"><a href="../index.html">홈</a><a href="../index.html#projects">프로젝트</a><a href="../academics.html">학업</a><a href="../index.html#awards">수상</a><a href="../index.html#activities">활동</a></nav>
+  </aside>
+  <main>
+
+    <a class="back" href="../index.html#projects">← 프로젝트 목록</a>
+    <section class="detail">
+      <div class="p-top"><span class="tag">AI 해커톤</span><span>2026 · 연고전 AI 해커톤 · 23위</span></div>
+      <h2 class="title">깃발 대항전 AI</h2>
+      <p class="subtitle">턴제 점령 게임에서 싸우는 AI 에이전트</p>
+    </section>
+    <section><div class="facts"><div class="fact"><b>45</b><span>반복한 버전</span></div><div class="fact"><b>48경기</b><span>역추적한 실전 리플레이</span></div><div class="fact"><b>70.2%</b><span>한 줄 변경 후 직전 버전 상대 승률</span></div></div></section>
+    
+    <section class="detail"><div class="block"><h3>한 일</h3><ul><li>160턴, 2팀이 싸우는 점령 게임용 봇과, 이를 시험할 시뮬레이터와 자동 실험 파이프라인을 만들었어요.</li><li>경제 건물 방어 인원을 정할 때 2~3칸 안의 적 전투병까지 미리 세어 한 턴 먼저 병력을 올렸더니 직전 버전 상대 승률이 70.2%(2,000경기)가 됐어요.</li></ul></div><div class="block"><h3>실패에서 배운 것</h3><ul><li>로컬에서는 강했지만 실전에서 12전 전패했어요. 리플레이 48경기를 역추적해 보니 깃발병을 너무 많이 써서 경기당 18.8기를 잃었고, 그중 93~97%가 상대 수비망 안에서 죽었어요.</li><li>자기 계열 봇끼리 싸우게 한 검증이 과적합을 만들었다는 걸 알고, 실전형 상대로 검증 체계를 바꿨어요.</li></ul></div></section>
+    <section><div class="stack"><span>Python</span><span>Simulation</span><span>Game AI</span></div><div class="links"><a href="https://github.com/uzo5525/ykhackathon" target="_blank" rel="noopener">GitHub ↗</a></div></section>
+    <footer>© 2026 유지원 · Jiwon Yoo</footer>
+  </main>
+</div>
+</body>
+</html>
